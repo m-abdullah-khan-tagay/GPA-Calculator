@@ -21,14 +21,14 @@ cout << "Enter Number of Courses : ";
 	cout << "Zeors And Negetive Numbers are NoT ALLOWED";	
 }
 }
+
 void intake()
 { 
- 
 int credit ;
 float marks ;
+float points;
 for (int i =0 ; i <number_of_subject; )
 {   
-    float points;
 	cout << "Enter Your Credit Hours for " 
 	<<  " course " <<i+1 <<" : " ;
 	
@@ -39,21 +39,21 @@ for (int i =0 ; i <number_of_subject; )
 	cout << "Enter Your marks  for " 
 	<<  " course  "<< i+1 <<"  in Decimal Points:  ";
 	cin >> marks;
-	while(1)
-	{
-		if (marks > 0 )
-	{
+	
+	while(marks <= 0)
+	{   
+	cout <<"zero and Negetive Values are Not allowed" <<endl;
+	cout <<"Enter marks again Bro  :" ;
+	cin >> marks;
+	}
     points = credit*marks;
 	total_quality_points = total_quality_points + points;
-	break;
-	}
-	cout <<"zero and Negetive Values are Not allowed";
-	}
 	i++;
+	} 
+    else 
+	cout << "zero and Negetive Values are Not allowed " <<endl;	
 }
-	else 
-	cout << "zero and Negetive Values are Not allowed ";
-}
+	
 }
   void GPA()
   { 
